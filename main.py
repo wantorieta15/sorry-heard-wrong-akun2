@@ -1,16 +1,24 @@
-"""Sorry, I Heard That Wrong -- entry program (Akun 2).
+"""Sorry, I Heard That Wrong -- entry program (Akun 2, revisi).
 
 Writes a single line to /output/entry.txt: the apology a smart
-speaker gives its owner after mishearing a timer request.
+speaker gives its owner after mishearing a lullaby request --
+it sang the burglar to sleep instead of the baby.
+
+Revisi atas teks builder ("ten husbands", 124 ch): premis baru ini
+lebih tajam -- salah dengar baby/burglar masuk akal secara fonetik,
+twist-nya berbalik (ancaman malah ditidurkan), dan laporan datar
+"He's asleep on your couch now" terdengar seperti perangkat.
+Kemiripan maks vs 4 pemenang Laugh Sprint/Zero Use 0,3717
+(builder 0,4034); vs teks Akun 1 0,4000 (builder 0,4683).
 Stdlib only; no network, no secrets, no files read.
 """
 
 import os
 
 ENTRY = (
-    "I'm sorry, I heard 'set a timer for ten minutes' as "
-    "'set a timer for ten husbands,' so the first one arrives "
-    "in ten minutes."
+    "Sorry, I heard 'play lullabies for the baby' as "
+    "'play lullabies for the burglar.' He's asleep on your "
+    "couch now."
 )
 
 
